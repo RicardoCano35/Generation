@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora Geométrica</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>🧮 Calculadora de Figuras Geométricas</h1>
+
+  <!-- Figuras Planas -->
+  <div class="section">
+    <h2>Figuras Planas</h2>
+
+    <div>
+      <h3>Cuadrado</h3>
+      Lado: <input type="number" id="ladoCuadrado">
+      <button onclick="calcularCuadrado()">Calcular</button>
+      <div class="result" id="resultadoCuadrado"></div>
+    </div>
+
+    <div>
+      <h3>Rectángulo</h3>
+      Base: <input type="number" id="baseRect">
+      Altura: <input type="number" id="alturaRect">
+      <button onclick="calcularRectangulo()">Calcular</button>
+      <div class="result" id="resultadoRectangulo"></div>
+    </div>
+
+    <div>
+      <h3>Triángulo</h3>
+      Base: <input type="number" id="baseTri">
+      Altura: <input type="number" id="alturaTri">
+      Lado A: <input type="number" id="ladoA">
+      Lado B: <input type="number" id="ladoB">
+      <button onclick="calcularTriangulo()">Calcular</button>
+      <div class="result" id="resultadoTriangulo"></div>
+    </div>
+
+    <div>
+      <h3>Círculo</h3>
+      Radio: <input type="number" id="radioCirc">
+      <button onclick="calcularCirculo()">Calcular</button>
+      <div class="result" id="resultadoCirculo"></div>
+    </div>
+
+    <div>
+      <h3>Trapecio</h3>
+      Base Mayor: <input type="number" id="baseMayor">
+      Base Menor: <input type="number" id="baseMenor">
+      Altura: <input type="number" id="alturaTrap">
+      Lado A: <input type="number" id="ladoTrapA">
+      Lado B: <input type="number" id="ladoTrapB">
+      <button onclick="calcularTrapecio()">Calcular</button>
+      <div class="result" id="resultadoTrapecio"></div>
+    </div>
+  </div>
+
+  <!-- Figuras Sólidas -->
+  <div class="section">
+    <h2>Figuras Sólidas</h2>
+
+    <div>
+      <h3>Cubo</h3>
+      Lado: <input type="number" id="ladoCubo">
+      <button onclick="calcularCubo()">Calcular</button>
+      <div class="result" id="resultadoCubo"></div>
+    </div>
+
+    <div>
+      <h3>Prisma Rectangular</h3>
+      Largo: <input type="number" id="largoPrisma">
+      Ancho: <input type="number" id="anchoPrisma">
+      Alto: <input type="number" id="altoPrisma">
+      <button onclick="calcularPrisma()">Calcular</button>
+      <div class="result" id="resultadoPrisma"></div>
+    </div>
+
+    <div>
+      <h3>Cilindro</h3>
+      Radio: <input type="number" id="radioCil">
+      Altura: <input type="number" id="alturaCil">
+      <button onclick="calcularCilindro()">Calcular</button>
+      <div class="result" id="resultadoCilindro"></div>
+    </div>
+
+    <div>
+      <h3>Esfera</h3>
+      Radio: <input type="number" id="radioEsfera">
+      <button onclick="calcularEsfera()">Calcular</button>
+      <div class="result" id="resultadoEsfera"></div>
+    </div>
+
+    <div>
+      <h3>Cono</h3>
+      Radio: <input type="number" id="radioCono">
+      Altura: <input type="number" id="alturaCono">
+      <button onclick="calcularCono()">Calcular</button>
+      <div class="result" id="resultadoCono"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
